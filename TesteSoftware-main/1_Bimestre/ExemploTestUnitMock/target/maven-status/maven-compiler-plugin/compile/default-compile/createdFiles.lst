@@ -1,0 +1,8 @@
+com\mycompany\exemplotestunitmock\ExemploTestUnitMock.class
+com\mycompany\TrabalhoMock\service\DescontoService.class
+com\mycompany\TrabalhoMock\model\Produto.class
+com\mycompany\TrabalhoMock\service\PagamentoService.class
+com\mycompany\TrabalhoMock\service\CarrinhoDeCompras.class
+com\mycompany\TrabalhoMock\service\CarrinhoDeCompras$ItemCarinho.class
+com\mycompany\TrabalhoMock\service\VendasService.class
+com\mycompany\TrabalhoMock\service\NotaFiscalService.class
